@@ -84,7 +84,7 @@ class GumbelSoftmax(nn.Module):
     >>> probs = gs(logits)
     >>> probs.shape
     torch.Size([2, 10])
-    >>> torch.allclose(probs.sum(dim=-1), torch.ones(2))
+    >>> torch.allclose(probs.sum(dim=-1), torch.ones(2))  # Each row sums to 1
     True
 
     >>> # With learnable temperature
